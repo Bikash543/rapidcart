@@ -1,0 +1,8 @@
+.page { display: grid; place-items: center; background: #f8faf4; padding: 20px; }
+.card { display: grid; text-align: center; width: min(100%, 420px); padding: clamp(24px, 6vw, 42px); border: 1px solid var(--line); border-radius: 25px; background: white; box-shadow: 0 15px 52px #143d2e0c; }
+.mark { display: grid; place-items: center; justify-self: center; color: #e4f4b7; background: var(--green); border-radius: 18px; width: 56px; height: 56px; }
+.card h1 { font-weight: 750; font-size: clamp(24px, 6vw, 31px); line-height: 1.2; letter-spacing: -.05em; margin: 24px 0 12px; }
+.card p { color: #566b61; margin: 14px 0 22px; }
+.link { font-weight: 650; color: var(--green); padding: 13px 0 0; font-size: 14px; }
+.link:hover { text-decoration: underline; }
+.card a:focus-visible { outline: 3px solid #659870; outline-offset: 3px; }

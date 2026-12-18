@@ -1,0 +1,17 @@
+.env*
+**/.env*
+*.pem
+*.key
+*.log
+*.tsbuildinfo
+node_modules
+.next
+.git
+.vercel
+coverage
+tests
+AGENTS.md
+TRACKING.md
+STRIPE.md
+README.md
+server.mjs
